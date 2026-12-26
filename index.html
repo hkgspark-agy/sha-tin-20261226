@@ -128,11 +128,11 @@
       <!-- Live Smart-Money Alert Strip -->
       <div class="bg-[var(--secondary)] border border-[var(--border)] rounded-xl px-3.5 py-2.5 text-xs flex flex-wrap items-center justify-between gap-2">
         <div class="text-[var(--secondary-foreground)] leading-relaxed">
-          🔥 <strong>09:46 賽日異動快報：</strong>
-          <strong>8號 明亮光輝</strong> 獨贏再跌 <span class="font-mono font-bold">21 → 14 → 12 (-43%)</span>，貼士指數急插 <span class="font-mono font-bold">34.2 → 14.1</span>！
-          <strong>6號 錶之無限</strong> 亦跌至 <span class="font-mono font-bold">22 → 14 (-36%)</span>；<strong>13號 快樂寶寶</strong> 退熱升至 <span class="font-mono font-bold">9.5 → 14 (+47%)</span>。
+          🚨 <strong>12:14 臨場極端異動警報：</strong>
+          <strong>8號 明亮光輝</strong> 位置池異常狂插至 <span class="font-mono font-bold text-[var(--error)]">1.6 倍（紅格全場最熱!!）</span>，但獨贏仍係 <span class="font-mono font-bold">12</span>、Q(2-8) <span class="font-mono font-bold">24</span>！
+          因位置池被掃低，反令 <strong>#3大才(P 2.6)</strong>、<strong>#7海鑽石(P 3.3)</strong>、<strong>#1疾風財子(P 3.8)</strong> 位置賠率特別抵買！<strong>#2萬里雲</strong> 落至 <span class="font-mono font-bold">3.8 / 1.6</span>。
         </div>
-        <span class="text-xs px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] shrink-0">更新 26/12 09:46 HKT</span>
+        <span class="text-xs px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] shrink-0">更新 26/12 12:14 HKT</span>
       </div>
 
       <!-- Race 1 Header Summary -->
@@ -279,7 +279,7 @@
                 <th class="py-2 px-2 font-medium">騎師 / 練馬師</th>
                 <th class="py-2 px-2 font-medium text-right">負磅(實磅)</th>
                 <th class="py-2 px-2 font-medium">評分/配備</th>
-                <th class="py-2 px-2 font-medium">賠率走勢 (3pm→8pm→09:46)</th>
+                <th class="py-2 px-2 font-medium">賠率走勢 (3pm→8pm→12:14)</th>
                 <th class="py-2 px-2 font-medium text-right">最新獨贏</th>
                 <th class="py-2 px-2 font-medium text-right">位置</th>
                 <th class="py-2 px-2 font-medium text-right">貼士(初→今)</th>
@@ -294,7 +294,7 @@
         <div class="mt-3 pt-2.5 border-t border-[var(--border)] flex flex-wrap gap-x-4 gap-y-1 text-xs text-[var(--muted-foreground)]">
           <span><strong>備註（後備馬）：</strong>1. 美神來 (評分21/羅富全) · 2. 龍之尊 (評分38/游達榮)</span>
           <span><strong>沙田草1200米標準時間（五班）：</strong>1:09.43</span>
-          <span><strong>數據狀態：</strong>隔夜走勢取自 on.cc；最新獨贏及賽日貼士指數更新至 26/12 09:46 HKT</span>
+          <span><strong>數據狀態：</strong>隔夜走勢取自 on.cc；最新獨贏及賽日貼士指數更新至 26/12 12:14 HKT（用戶截圖）</span>
         </div>
       </div>
 
@@ -627,7 +627,7 @@
     // REAL VERIFIED DATA: 2026-12-26 SHA TIN (Updated 09:46 HKT)
     // ==============================
     const STORAGE_KEY_RESULTS = 'st_20261226_results_v1';
-    const STORAGE_KEY_ODDS = 'st_20261226_r1odds_v2';
+    const STORAGE_KEY_ODDS = 'st_20261226_r1odds_v3';
 
     const DRAW_STATS_1200 = {
       1: { runs: 199, wins: 24, winPct: 12.1, top3: 32 },
@@ -669,7 +669,7 @@
         rtg: 40, rtgChg: -2, horseWt: 1178, wtChg: -11, age: 4, days: 10, gear: 'CP1/TT',
         jockey: '麥文堅', trainer: '方嘉柏', last6: '11/9/6/11/12/9', bestTime: '1:09.81',
         style: '後上', cdRec: '0-0-0-1', tipsInit: 6.0, tipsIdx: 7.0, modelWin: 10.2, modelPlace: 31,
-        o3pm: 9.3, o6pm: 9.3, o8pm: 9.6, winOdds: 9.0, placeOdds: 3.6,
+        o3pm: 9.3, o6pm: 9.3, o8pm: 9.6, winOdds: 9.1, placeOdds: 3.8,
         role: '冷腳', tags: ['降班', '首配羊毛箍', '急出10日'],
         note: '四班降落五班，上仗跑谷草1200米雖得11名但只輸2¼馬位且末段追勢唔錯。惟排14檔最外兼負135磅重磅，需靠好發揮。'
       },
@@ -678,7 +678,7 @@
         rtg: 40, rtgChg: 0, horseWt: 1133, wtChg: +1, age: 5, days: 42, gear: '—',
         jockey: '艾兆禮', trainer: '賀賢', last6: '11/3/1/7/12/6', bestTime: '1:08.53',
         style: '居中', cdRec: '1-0-1-6', tipsInit: 3.2, tipsIdx: 3.3, modelWin: 16.1, modelPlace: 43,
-        o3pm: 4.1, o6pm: 4.7, o8pm: 4.6, winOdds: 4.2, placeOdds: 1.9,
+        o3pm: 4.1, o6pm: 4.7, o8pm: 4.6, winOdds: 3.8, placeOdds: 1.6,
         role: '穩陣膽', tags: ['降班', '同程勝出', '試閘良', '3檔好位'],
         note: '今場最大熱門！季內10月1日就喺同場同程五班贏過1:08.53（同場最快）。休42日並試兩課閘後狀態回勇，早市再收緊至4.2倍。'
       },
@@ -687,7 +687,7 @@
         rtg: 40, rtgChg: -2, horseWt: 1082, wtChg: -2, age: 9, days: 24, gear: 'H',
         jockey: '袁幸堯', trainer: '葉楚航', last6: '6/6/2/4/5/8', bestTime: '1:08.74',
         style: '居中', cdRec: '4-0-3-28', tipsInit: 4.9, tipsIdx: 5.4, modelWin: 13.9, modelPlace: 40,
-        o3pm: 6.6, o6pm: 6.1, o8pm: 6.4, winOdds: 6.3, placeOdds: 2.4,
+        o3pm: 6.6, o6pm: 6.1, o8pm: 6.4, winOdds: 6.3, placeOdds: 2.6,
         role: '次選', tags: ['降班', '減7磅', '同程4捷'],
         note: '9歲老馬經驗豐富，同場同程贏過4次！見習騎師減7磅後實際只負128磅極著數；近4仗平均只輸1¾馬位同場最穩。'
       },
@@ -696,7 +696,7 @@
         rtg: 39, rtgChg: -2, horseWt: 1051, wtChg: -18, age: 4, days: 27, gear: 'B1/TT',
         jockey: '奧爾民', trainer: '蘇偉賢', last6: '11/10/7/12/10/4', bestTime: '1:09.86',
         style: '居中', cdRec: '0-0-0-4', tipsInit: 57.1, tipsIdx: 99, modelWin: 2.9, modelPlace: 11,
-        o3pm: 21, o6pm: 22, o8pm: 20, winOdds: 18, placeOdds: 5.4,
+        o3pm: 21, o6pm: 22, o8pm: 20, winOdds: 20, placeOdds: 6.6,
         role: '邊緣', tags: ['降班', '首戴眼罩', '王牌'],
         note: '首次落五班兼首次戴眼罩(B1)，報名掛王牌(+)，體重輕咗18磅。往績暫未突出，屬變陣搏殺冷門，只宜小注防範。'
       },
@@ -705,7 +705,7 @@
         rtg: 35, rtgChg: -2, horseWt: 1107, wtChg: +14, age: 5, days: 20, gear: 'TT',
         jockey: '梁家俊', trainer: '丁冠豪', last6: '9/12/12/10/11/10', bestTime: '1:10.10',
         style: '居中', cdRec: '0-0-1-3', tipsInit: 99, tipsIdx: 99, modelWin: 2.8, modelPlace: 10,
-        o3pm: 16, o6pm: 16, o8pm: 16, winOdds: 19, placeOdds: 5.1,
+        o3pm: 16, o6pm: 16, o8pm: 16, winOdds: 22, placeOdds: 7.4,
         role: '觀望', tags: ['轉騎師', '王牌'],
         note: '近6仗全部跑第9至12名，雖然掛王牌同換梁家俊，但狀態及時間指標仍未見起色。'
       },
@@ -714,7 +714,7 @@
         rtg: 34, rtgChg: -2, horseWt: 1280, wtChg: +7, age: 4, days: 48, gear: 'B',
         jockey: '黃智弘', trainer: '文家良', last6: '11/4/7/7/5/10', bestTime: '1:08.93',
         style: '居中', cdRec: '0-0-0-6', tipsInit: 23.4, tipsIdx: 22.9, modelWin: 7.0, modelPlace: 22,
-        o3pm: 22, o6pm: 20, o8pm: 20, winOdds: 14, placeOdds: 5.6,
+        o3pm: 22, o6pm: 20, o8pm: 20, winOdds: 14, placeOdds: 4.9,
         role: '飛數黑馬', tags: ['急跌36%', '東網推介', '減3磅'],
         note: '東網金駒推介！前仗（10月1日）同程跑第4名造出1:08.93其實好快，上仗轉跑泥地先失準。今早再急跌至14倍(-36%)，冷味甚濃！'
       },
@@ -723,7 +723,7 @@
         rtg: 34, rtgChg: -1, horseWt: 1157, wtChg: +3, age: 5, days: 17, gear: 'TT',
         jockey: '黎應揚', trainer: '伍鵬志', last6: '3/9/14/6/9/6', bestTime: '1:09.74',
         style: '居中', cdRec: '0-0-0-3', tipsInit: 6.7, tipsIdx: 6.5, modelWin: 8.8, modelPlace: 27,
-        o3pm: 7.0, o6pm: 7.2, o8pm: 7.1, winOdds: 7.6, placeOdds: 2.6,
+        o3pm: 7.0, o6pm: 7.2, o8pm: 7.1, winOdds: 8.3, placeOdds: 3.3,
         role: '配腳', tags: ['上仗季軍', '4檔好位', '進度向好'],
         note: '上仗跑谷草1200米首次入三甲（得第3，輸1¾馬位），抽4檔好位可守住前列，伍鵬志廐部署積極。'
       },
@@ -732,7 +732,7 @@
         rtg: 32, rtgChg: -2, horseWt: 1150, wtChg: +15, age: 5, days: 73, gear: 'B-/CP2/TT',
         jockey: '金誠剛', trainer: '廖康銘', last6: '9/4/6/4/8/6', bestTime: '1:09.47',
         style: '後上', cdRec: '0-0-0-3', tipsInit: 34.2, tipsIdx: 14.1, modelWin: 9.6, modelPlace: 28,
-        o3pm: 21, o6pm: 15, o8pm: 14, winOdds: 12, placeOdds: 3.8,
+        o3pm: 21, o6pm: 15, o8pm: 14, winOdds: 12, placeOdds: 1.6,
         role: '飛數黑馬', tags: ['急跌43%', '1檔黃金位', '休73日'],
         note: '今場最強「落飛馬」！隔夜21→15→14→今早再插至12倍(-43%)，貼士指數亦由34.2急跌到14.1！抽1檔歷史勝率最高12.1%，惟休73日宜防範。'
       },
@@ -741,7 +741,7 @@
         rtg: 31, rtgChg: -2, horseWt: 1160, wtChg: +24, age: 5, days: 34, gear: '—',
         jockey: '田泰安', trainer: '桂福特', last6: '4/5/5/4/8/12', bestTime: '1:09.70',
         style: '居中', cdRec: '0-0-0-8', tipsInit: 14.8, tipsIdx: 16.1, modelWin: 8.3, modelPlace: 25,
-        o3pm: 8.5, o6pm: 7.8, o8pm: 7.8, winOdds: 8.2, placeOdds: 2.7,
+        o3pm: 8.5, o6pm: 7.8, o8pm: 7.8, winOdds: 7.8, placeOdds: 2.8,
         role: '配腳', tags: ['上仗受阻', '王牌', '穩定'],
         note: '「上仗輸得有理由」馬！11月22日受碰撞後仍追出次快末段得第4。掛王牌配田泰安，惟11檔較外及體重增24磅需留意。'
       },
@@ -750,7 +750,7 @@
         rtg: 29, rtgChg: -2, horseWt: 1153, wtChg: -1, age: 4, days: 34, gear: 'B/TT',
         jockey: '巴度', trainer: '黎昭昇', last6: '7/14/10/10/12/14', bestTime: '1:09.87',
         style: '後上', cdRec: '0-0-0-5', tipsInit: 99, tipsIdx: 99, modelWin: 2.8, modelPlace: 9,
-        o3pm: 42, o6pm: 45, o8pm: 44, winOdds: 43, placeOdds: 11,
+        o3pm: 42, o6pm: 45, o8pm: 44, winOdds: 45, placeOdds: 13,
         role: '冷門', tags: ['轉廐第2戰', 'DRF第3選'],
         note: '轉投黎昭昇廐初出即有進步得第7（輸3¼馬位），外媒DRF揀作冷門第3選；但巴度配9檔大後上，風險偏高。'
       },
@@ -759,7 +759,7 @@
         rtg: 27, rtgChg: -2, horseWt: 1126, wtChg: +49, age: 8, days: 104, gear: 'B/TT',
         jockey: '鍾易禮', trainer: '鄭俊偉', last6: '13/11/10/10/13/2', bestTime: '1:09.96',
         style: '居中', cdRec: '0-0-0-3', tipsInit: 99, tipsIdx: 99, modelWin: 4.3, modelPlace: 15,
-        o3pm: 43, o6pm: 42, o8pm: 43, winOdds: 49, placeOdds: 10,
+        o3pm: 43, o6pm: 42, o8pm: 43, winOdds: 52, placeOdds: 13,
         role: '冷門', tags: ['2檔好位', '休104日', '體重+49'],
         note: '雖然抽到2檔好位兼減2磅，但8歲休戰104日兼體重暴增49磅，通常狀態未足，宜先觀察。'
       },
@@ -768,7 +768,7 @@
         rtg: 25, rtgChg: -2, horseWt: 1277, wtChg: -2, age: 6, days: 34, gear: 'B/TT',
         jockey: '楊明綸', trainer: '徐雨石', last6: '11/9/13/8/4/2', bestTime: '1:09.54',
         style: '居中', cdRec: '0-1-0-7', tipsInit: 99, tipsIdx: 79.2, modelWin: 3.8, modelPlace: 14,
-        o3pm: 21, o6pm: 21, o8pm: 22, winOdds: 24, placeOdds: 6.0,
+        o3pm: 21, o6pm: 21, o8pm: 22, winOdds: 26, placeOdds: 7.7,
         role: '冷門', tags: ['近60日旺廐', '試閘第1'],
         note: '練馬師徐雨石近60日狀態全場最佳（13勝/98出賽，13%），呢匹馬剛於12月21日試閘贏第1名，小心12檔突襲。'
       },
@@ -777,7 +777,7 @@
         rtg: 24, rtgChg: -2, horseWt: 1066, wtChg: +1, age: 5, days: 24, gear: 'CP/TT',
         jockey: '杜苑欣', trainer: '巫偉傑', last6: '5/10/11/5/6/9', bestTime: '1:09.66',
         style: '後上', cdRec: '0-0-0-4', tipsInit: 99, tipsIdx: 79.2, modelWin: 6.9, modelPlace: 21,
-        o3pm: 9.5, o6pm: 10, o8pm: 11, winOdds: 14, placeOdds: 3.7,
+        o3pm: 9.5, o6pm: 10, o8pm: 11, winOdds: 15, placeOdds: 5.3,
         role: '觀望', tags: ['急升47%退熱', '8檔劣勢'],
         note: '上仗跑谷草1000米得第5，但賠率一路退熱（9.5→10→11→12→14），加上抽中歷史勝率最低8檔（4.1%）及後上跑法，慢步速蝕底。'
       },
@@ -786,7 +786,7 @@
         rtg: 23, rtgChg: -2, horseWt: 1180, wtChg: +27, age: 5, days: 42, gear: 'CP-/SR-/B2/TT',
         jockey: '蔡明紹', trainer: '韋達', last6: '12/5/2/9/7/3', bestTime: '1:09.44',
         style: '居中', cdRec: '1-0-0-6', tipsInit: 74.2, tipsIdx: 99, modelWin: 2.7, modelPlace: 10,
-        o3pm: 18, o6pm: 18, o8pm: 16, winOdds: 19, placeOdds: 3.9,
+        o3pm: 18, o6pm: 18, o8pm: 16, winOdds: 21, placeOdds: 6.3,
         role: '冷門', tags: ['同程勝出', '重戴眼罩', '王牌'],
         note: '掛王牌並除去羊毛面箍/鼻箍、重戴眼罩(B2)，曾贏過同場同程，負最輕118磅，可惜排13檔較外及體重增27磅。'
       }
@@ -1252,7 +1252,7 @@
       localStorage.removeItem(STORAGE_KEY_ODDS);
       r1Horses = DEFAULT_R1_HORSES.map(h => ({ ...h }));
       renderQuickCardOdds(); renderProbChart(); renderStrategies(); renderR1Table();
-      showToast('已還原 09:46 最新賠率數據');
+      showToast('已還原 12:14 臨場賠率數據');
     });
 
     // Horse Detail Modal
@@ -1756,7 +1756,7 @@
     function buildReportText() {
       const header = `【2026/12/26 沙田日賽戰報】`;
       if (results.length === 0) {
-        return `${header}\n暫未有賽果紀錄。目前第1場 09:46 最新賠率：\n` +
+        return `${header}\n暫未有賽果紀錄。目前第1場 12:14 臨場賠率：\n` +
           [2,3,8,6,1,7,9].map(n => {
             const h = getHorse(n);
             return `#${h.no} ${h.name} (${h.draw}檔) 獨贏${h.winOdds} / 位置${h.placeOdds}`;
