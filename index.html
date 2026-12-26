@@ -126,13 +126,20 @@
     <!-- ===================================== -->
     <section id="tab-r1" class="tab-panel space-y-4 animate-fade">
       <!-- Live Smart-Money Alert Strip -->
-      <div class="bg-[var(--secondary)] border border-[var(--border)] rounded-xl px-3.5 py-2.5 text-xs flex flex-wrap items-center justify-between gap-2">
-        <div class="text-[var(--secondary-foreground)] leading-relaxed">
-          🚨 <strong>12:14 臨場極端異動警報：</strong>
-          <strong>8號 明亮光輝</strong> 位置池異常狂插至 <span class="font-mono font-bold text-[var(--error)]">1.6 倍（紅格全場最熱!!）</span>，但獨贏仍係 <span class="font-mono font-bold">12</span>、Q(2-8) <span class="font-mono font-bold">24</span>！
-          因位置池被掃低，反令 <strong>#3大才(P 2.6)</strong>、<strong>#7海鑽石(P 3.3)</strong>、<strong>#1疾風財子(P 3.8)</strong> 位置賠率特別抵買！<strong>#2萬里雲</strong> 落至 <span class="font-mono font-bold">3.8 / 1.6</span>。
+      <div class="bg-[var(--secondary)] border border-[var(--border)] rounded-xl px-3.5 py-3 text-xs space-y-1">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="font-bold text-sm text-[var(--secondary-foreground)]">🏁 第1場結果：9 - 14 - 13 - 12｜套路大檢討</div>
+          <span class="text-xs px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] shrink-0">更新 26/12 12:37 HKT</span>
         </div>
-        <span class="text-xs px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] shrink-0">更新 26/12 12:14 HKT</span>
+        <div class="text-[var(--foreground)] leading-relaxed">
+          ① <strong>外檔橫掃：</strong>11 / 13 / 8 / 12 檔包辦前四，內檔(1–4)全滅！
+          ② <strong>輕磅大勝：</strong>126 / 118 / 119 / 120 磅全數減2磅，重磅馬(134–135)落第！
+          ③ <strong>#8 位置 1.6 異常飛 = 假飛陷阱（四甲不入）！</strong>
+          ④ <strong>王牌馬(+)爆發：</strong>#9 牛精豪情(上仗受阻追第4)、#14 紅旺繽紛、#12 八里旺全屬王牌。
+        </div>
+        <div class="text-[var(--muted-foreground)] pt-0.5">
+          👉 <strong>注意：</strong>R2 (13:00) 係<strong>泥地1800米</strong>，唔好直接套用草地A外檔偏差；R3 (13:30) 返草地A 2000米再驗證！
+        </div>
       </div>
 
       <!-- Race 1 Header Summary -->
@@ -626,7 +633,7 @@
     // ==============================
     // REAL VERIFIED DATA: 2026-12-26 SHA TIN (Updated 09:46 HKT)
     // ==============================
-    const STORAGE_KEY_RESULTS = 'st_20261226_results_v1';
+    const STORAGE_KEY_RESULTS = 'st_20261226_results_v2';
     const STORAGE_KEY_ODDS = 'st_20261226_r1odds_v3';
 
     const DRAW_STATS_1200 = {
@@ -661,7 +668,16 @@
     };
 
     // Pre-loaded official results (update & push when races finish!)
-    const OFFICIAL_SEED_RESULTS = [];
+    const OFFICIAL_SEED_RESULTS = [
+      {
+        raceNo: 1, surface: "草地A", dist: "1200米", name: "聖誕花讓賽",
+        p1: 9, p2: 14, p3: 13, p4: 12, winDraw: 11, winOdds: 7.8,
+        style: "居中", pace: "正常", rail: "外疊", favType: "次熱",
+        jockey: "田泰安", trainer: "桂福特",
+        notes: "外檔(11/13/8/12)橫掃前4！輕磅(118–126磅)全勝！#9/#14/#12全屬王牌馬(+)；#8明亮光輝1.6位置異常飛四甲不入＝假飛陷阱！",
+        bet: 0, ret: 0, isDemo: false, savedAt: "12:35"
+      }
+    ];
 
     const DEFAULT_R1_HORSES = [
       {
